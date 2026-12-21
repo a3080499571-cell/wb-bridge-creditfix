@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.WBBridge" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- 冷启动显示：品牌底色 + 桥形图标，不加人为延时。 -->
+    <style name="Theme.WBBridge.Launch" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+</resources>

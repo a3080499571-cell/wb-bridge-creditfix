@@ -1,0 +1,15 @@
+WB Bridge
+Copyright (c) 2026 lszyk26
+
+This project refers to, and in later revisions may port parts of:
+
+  WorkBuddy-Hub-Android
+  https://github.com/xc3qaq/WorkBuddy-Hub-Android
+  Copyright (c) 2026 xc3qaq
+  Licensed under the MIT License
+
+The upstream protocol behaviour used here (endpoints, header conventions,
+request shaping, credential shape) was measured against the live service by
+that project. Re-deriving it independently would mean repeating the same
+reverse engineering; parts of it are therefore carried over under the MIT
+terms above. See LICENSE.

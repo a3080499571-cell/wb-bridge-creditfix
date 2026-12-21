@@ -1,0 +1,17 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+*.apk
+*.aab
+accounts-*.json
+.DS_Store
+
+# 开发签名：故意入库。
+# CI 的 runner 是一次性的，默认 debug keystore 每次构建都会重新生成，
+# 导致每个 APK 签名不同、无法覆盖安装。放一份固定的开发密钥进来，
+# 签名就连住了。它不是发布密钥，密码写在下面，不需要保密。
+*.jks
+*.keystore
+!dev-keystore.p12
